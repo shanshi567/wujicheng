@@ -1,0 +1,11 @@
+﻿{
+    "name": "Mistthorn.Client",
+    "references": [
+        "UnityEngine.UI"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "PEProtocol.dll",
+        "PESocket.dll"
+    ]
+}

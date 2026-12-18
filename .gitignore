@@ -1,0 +1,25 @@
+# Unity-generated files and local editor settings
+/雾棘城/Client/Library/
+/雾棘城/Client/Temp/
+/雾棘城/Client/[Oo]bj/
+/雾棘城/Client/Logs/
+/雾棘城/Client/UserSettings/
+/雾棘城/Client/Build/
+/雾棘城/Client/Builds/
+/雾棘城/Client/MemoryCaptures/
+/雾棘城/Client/Recordings/
+/雾棘城/Client/*.csproj
+/雾棘城/Client/*.sln
+/雾棘城/Client/*.slnx
+
+# Visual Studio and server build output
+.vs/
+*.suo
+*.user
+/雾棘城/Server/**/[Bb]in/
+/雾棘城/Server/**/[Oo]bj/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
